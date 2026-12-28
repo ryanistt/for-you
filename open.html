@@ -16,10 +16,10 @@
   const k = location.hash.slice(1).replace(/-/g, '+').replace(/_/g, '/');
   const locked = 'This page is locked. Please scan the QR code on the card to open it.';
   if (!k) return say(locked);
-  const total = 8428236;
+  const total = 8430638;
   let data;
   try {
-    const r = await fetch("page-6593d507a5.bin");
+    const r = await fetch("page-9f70da4609.bin");
     if (!r.ok) throw 0;
     const box = new Uint8Array(total), rd = r.body.getReader();
     let n = 0;
